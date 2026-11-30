@@ -17,10 +17,11 @@
   ],
   "storageKeys": [
     "table-fara-frontiere.lang",
-    "table-fara-frontiere.prefs"
+    "table-fara-frontiere.prefs",
+    "table-fara-frontiere.stats"
   ],
-  "sizeBytes": 916423,
-  "sha256": "622f5bb0404424664c9f30dc30abb0adcd3bea5f013e0bebd508761ba52cc80b",
+  "sizeBytes": 920229,
+  "sha256": "ee1dfffe45f3053c1b40ec11d67560fdd8b49b3cfbd657b1819ad83d84737ad7",
   "csp": {
     "present": true,
     "directives": {
