@@ -96,4 +96,4 @@ fff-kit 1.1.4: érintési célok és minimális szövegméret.
 Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (az alkalmazásban említettek szerint). Kapcsolat: alexio@trom.tf
 
 ## Összefoglaló
-A Table fără frontiere egyetlen fájlba zárt atlasz 17 backgammon-családba tartozó játékkal (nyugati backgammon, görög Tavli, török Tavla, Narde, román tábla-változatok és mások), amelyek egy helyi, oktatási célú, négy nehézségi szintű MI ellen játszhatók, egységes szabálymotoron. Billentyűparancsok állnak rendelkezésre; a localStorage csak a beállításokat tárolja, hálózati kérések nincsenek. A felület román nyelvű. MIT licenc (lásd LICENSE).
+A Table fără frontiere egyetlen fájlba zárt atlasz 17 backgammon-családba tartozó játékkal (nyugati backgammon, görög Tavli, török Tavla, Narde, román tábla-változatok és mások), amelyek egy helyi, oktatási célú, négy nehézségi szintű MI ellen játszhatók, egységes szabálymotoron. Billentyűparancsok állnak rendelkezésre; a localStorage csak a beállításokat tárolja, hálózati kérések nincsenek. A felület román nyelvű. Apache-2.0 licenc (lásd LICENSE).
