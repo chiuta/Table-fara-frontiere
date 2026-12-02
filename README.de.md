@@ -48,7 +48,7 @@ Lade `index.html` herunter und öffne sie in einem Browser; sie funktioniert ohn
 
 ## Lizenz
 
-MIT — siehe die Datei `LICENSE`. Der Kopf von `index.html` und der Text der Oberfläche nennen dieselbe Lizenz (ein früherer Hinweis „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit, 2026-10-11, entfernt, um den Widerspruch zu beseitigen).
+Apache-2.0 — siehe die Datei `LICENSE`. Der Kopf von `index.html` und der Text der Oberfläche nennen dieselbe Lizenz (ein früherer Hinweis „CC-BY-SA 4.0“ in der Oberfläche wurde beim Audit, 2026-10-11, entfernt, um den Widerspruch zu beseitigen).
 
 ## Marken
 
@@ -96,4 +96,4 @@ Runde 5:
 Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (wie in der App angegeben). Kontakt: alexio@trom.tf
 
 ## Zusammenfassung
-Table fără frontiere ist ein Ein-Datei-Atlas mit 17 Spielen der Backgammon-Familie (westliches Backgammon, griechisches Tavli, türkisches Tavla, Narde, rumänische Table-Varianten und mehr), spielbar gegen eine lokale, didaktische KI mit vier Schwierigkeitsstufen auf einer einheitlichen Regel-Engine. Tastenkürzel sind vorhanden; nur Einstellungen werden in localStorage gespeichert, und es werden keine Netzwerkanfragen gestellt. Oberfläche auf Rumänisch. Lizenz MIT (siehe LICENSE).
+Table fără frontiere ist ein Ein-Datei-Atlas mit 17 Spielen der Backgammon-Familie (westliches Backgammon, griechisches Tavli, türkisches Tavla, Narde, rumänische Table-Varianten und mehr), spielbar gegen eine lokale, didaktische KI mit vier Schwierigkeitsstufen auf einer einheitlichen Regel-Engine. Tastenkürzel sind vorhanden; nur Einstellungen werden in localStorage gespeichert, und es werden keine Netzwerkanfragen gestellt. Oberfläche auf Rumänisch. Lizenz Apache-2.0 (siehe LICENSE).

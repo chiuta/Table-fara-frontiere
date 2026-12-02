@@ -48,7 +48,7 @@ Téléchargez `index.html` et ouvrez-le dans un navigateur ; il fonctionne sans 
 
 ## Licence
 
-MIT — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une ancienne mention « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, le 2026-10-11, pour éliminer la contradiction).
+Apache-2.0 — voir le fichier `LICENSE`. L'en-tête de `index.html` et le texte de l'interface indiquent la même licence (une ancienne mention « CC-BY-SA 4.0 » dans l'interface a été supprimée lors de l'audit, le 2026-10-11, pour éliminer la contradiction).
 
 ## Marques
 

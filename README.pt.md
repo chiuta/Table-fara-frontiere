@@ -48,7 +48,7 @@ Descarregue `index.html` e abra-o num navegador; funciona sem Internet.
 
 ## Licença
 
-MIT — veja o ficheiro `LICENSE`. O cabeçalho de `index.html` e o texto da interface indicam a mesma licença (uma menção anterior a «CC-BY-SA 4.0» na interface foi removida na auditoria, 2026-10-11, para eliminar a contradição).
+Apache-2.0 — veja o ficheiro `LICENSE`. O cabeçalho de `index.html` e o texto da interface indicam a mesma licença (uma menção anterior a «CC-BY-SA 4.0» na interface foi removida na auditoria, 2026-10-11, para eliminar a contradição).
 
 ## Marcas
 
@@ -96,4 +96,4 @@ Ronda 5:
 Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (conforme mencionado na aplicação). Contacto: alexio@trom.tf
 
 ## Resumo
-Table fără frontiere é um atlas num único ficheiro de 17 jogos da família do gamão (gamão ocidental, Tavli grego, Tavla turca, Narde, variantes romenas de tábuas e outros) jogáveis contra uma IA local com função didática, com quatro níveis de dificuldade, num motor de regras unificado. Estão previstos atalhos de teclado; apenas as preferências são guardadas em localStorage e não é feito nenhum pedido de rede. Interface em romeno. Licença MIT (ver LICENSE).
+Table fără frontiere é um atlas num único ficheiro de 17 jogos da família do gamão (gamão ocidental, Tavli grego, Tavla turca, Narde, variantes romenas de tábuas e outros) jogáveis contra uma IA local com função didática, com quatro níveis de dificuldade, num motor de regras unificado. Estão previstos atalhos de teclado; apenas as preferências são guardadas em localStorage e não é feito nenhum pedido de rede. Interface em romeno. Licença Apache-2.0 (ver LICENSE).

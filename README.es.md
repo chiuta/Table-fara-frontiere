@@ -48,7 +48,7 @@ Descarga `index.html` y ábrelo en un navegador; funciona sin Internet.
 
 ## Licencia
 
-MIT — véase el archivo `LICENSE`. La cabecera de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior a «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para suprimir la contradicción).
+Apache-2.0 — véase el archivo `LICENSE`. La cabecera de `index.html` y el texto de la interfaz indican la misma licencia (una mención anterior a «CC-BY-SA 4.0» en la interfaz se eliminó en la auditoría, 2026-10-11, para suprimir la contradicción).
 
 ## Marcas
 
@@ -97,4 +97,4 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (según se menciona en la a
 
 ## Resumen
 
-Table fără frontiere es un atlas en un solo archivo de 17 juegos de la familia del backgammon (backgammon occidental, Tavli griego, Tavla turca, Narde, variantes rumanas de tablas y más) jugables contra una IA local de carácter didáctico con cuatro niveles de dificultad, sobre un motor de reglas unificado. Se incluyen atajos de teclado; solo se guardan las preferencias en localStorage y no se hace ninguna solicitud de red. Interfaz en rumano. Licencia MIT (véase LICENSE).
+Table fără frontiere es un atlas en un solo archivo de 17 juegos de la familia del backgammon (backgammon occidental, Tavli griego, Tavla turca, Narde, variantes rumanas de tablas y más) jugables contra una IA local de carácter didáctico con cuatro niveles de dificultad, sobre un motor de reglas unificado. Se incluyen atajos de teclado; solo se guardan las preferencias en localStorage y no se hace ninguna solicitud de red. Interfaz en rumano. Licencia Apache-2.0 (véase LICENSE).

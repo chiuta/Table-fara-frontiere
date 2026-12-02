@@ -58,7 +58,7 @@ A single file, `index.html`: no CDN, no external fonts or scripts, no tracking, 
 
 ## License
 
-MIT — see the `LICENSE` file. The header of `index.html` and the interface text state the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed during the audit, 2026-10-11, to remove the contradiction).
+Apache-2.0 — see the `LICENSE` file. The header of `index.html` and the interface text state the same license (an earlier "CC-BY-SA 4.0" mention in the interface was removed during the audit, 2026-10-11, to remove the contradiction).
 
 ## Trademarks
 
@@ -107,4 +107,4 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (as mentioned in the app). 
 
 ## English summary
 
-Table fără frontiere is a single-file atlas of 17 backgammon-family games (Western backgammon, Greek Tavli, Turkish Tavla, Narde, Romanian table variants and more) playable against a local, educational AI with four difficulty levels, on one unified rules engine. Keyboard shortcuts are provided; only preferences are stored in localStorage and no network requests are made. UI in Romanian. Licensed MIT (see LICENSE).
+Table fără frontiere is a single-file atlas of 17 backgammon-family games (Western backgammon, Greek Tavli, Turkish Tavla, Narde, Romanian table variants and more) playable against a local, educational AI with four difficulty levels, on one unified rules engine. Keyboard shortcuts are provided; only preferences are stored in localStorage and no network requests are made. UI in Romanian. Licensed Apache-2.0 (see LICENSE).

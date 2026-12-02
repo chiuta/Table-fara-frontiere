@@ -60,7 +60,7 @@ Un singur fișier, `index.html`: fără CDN, fără fonturi sau scripturi extern
 
 ## Licență
 
-MIT — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
+Apache-2.0 — vezi fișierul `LICENSE`. Antetul din `index.html` și textul din interfață indică aceeași licență (o mențiune anterioară „CC-BY-SA 4.0” din interfață a fost eliminată la audit, 2026-10-11, pentru a elimina contradicția).
 
 ## Mărci
 
@@ -109,4 +109,4 @@ Alexio — Alexandru-Ionuț Chiuță, Centrul StrING (după cum este menționat 
 
 ## Rezumat
 
-Table fără frontiere este un atlas într-un singur fișier cu 17 jocuri din familia table (table occidentale/backgammon, Tavli grecesc, Tavla turcească, Narde, variante românești de table și altele), jucabile împotriva unui AI local, educațional, cu patru niveluri de dificultate, pe un motor unificat de reguli. Sunt furnizate scurtături de tastatură; în localStorage se stochează doar preferințele și nu se fac cereri de rețea. Interfață în română. Licență MIT (vezi LICENSE).
+Table fără frontiere este un atlas într-un singur fișier cu 17 jocuri din familia table (table occidentale/backgammon, Tavli grecesc, Tavla turcească, Narde, variante românești de table și altele), jucabile împotriva unui AI local, educațional, cu patru niveluri de dificultate, pe un motor unificat de reguli. Sunt furnizate scurtături de tastatură; în localStorage se stochează doar preferințele și nu se fac cereri de rețea. Interfață în română. Licență Apache-2.0 (vezi LICENSE).
