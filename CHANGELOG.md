@@ -2,6 +2,10 @@
 
 Format: [SemVer](https://semver.org/lang/ro/) MAJOR.MINOR.PATCH. Istoricul versiunilor 1.x se află în secțiunea „Istoric / Changelog” din `README.ro.md`.
 
+## Unreleased
+
+- New: local won/lost record per variant in the end-of-game window (8 languages); test tests/stats.test.mjs.
+
 ## 2.2.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):

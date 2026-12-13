@@ -41,7 +41,7 @@ A playable atlas of the "tables" family of games: Western backgammon, Greek Tavl
 
 ## Privacy and network
 
-- **Local storage (localStorage):** a single key, `table-fara-frontiere.prefs`, with your preferences: theme, text size, sound, AI level, the doubling cube option and the display of point numbers.
+- **Local storage (localStorage):** `table-fara-frontiere.prefs` (theme, text size, sound, AI level, the doubling cube option, point numbers) and `table-fara-frontiere.stats` (games won/lost per variant, shown in the end-of-game window; nothing is sent; test: `node tests/stats.test.mjs .`).
 - **Network:** the app makes no network requests and loads no external resources. The Buy Me a Coffee links open only on click. No telemetry.
 
 ## Running locally / offline
