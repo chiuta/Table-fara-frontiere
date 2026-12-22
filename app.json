@@ -19,8 +19,8 @@
     "table-fara-frontiere.lang",
     "table-fara-frontiere.prefs"
   ],
-  "sizeBytes": 971342,
-  "sha256": "66c93b1809332c71fe2e2c95ee4c1130390862b9f569c4a078f34321072d36c7",
+  "sizeBytes": 973780,
+  "sha256": "7cb014b88178eaa590cb97a152ae0eb8390fd2a9d92d74a5b57a7be6f37ec6d2",
   "csp": {
     "present": true,
     "directives": {
@@ -33,7 +33,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' sha256×10",
+      "script-src": "'self' sha256×11",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
