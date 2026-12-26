@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "table-fara-frontiere",
   "name": "Table fără frontiere — 17 variante de table contra AI local",
-  "version": "2.2.5",
-  "updated": "2026-12-13",
+  "version": "2.3.0",
+  "updated": "2026-12-26",
   "description": "Atlas jucabil de table / backgammon: 17 variante contra AI local. 100% offline, fără telemetrie, un singur fișier.",
   "egress": [],
   "permissions": [
@@ -19,8 +19,8 @@
     "table-fara-frontiere.lang",
     "table-fara-frontiere.prefs"
   ],
-  "sizeBytes": 980095,
-  "sha256": "dfe52a2448b0d9e47f91362920eb20835939f054f33c409ac9c379558c01abdb",
+  "sizeBytes": 980774,
+  "sha256": "a9c270a0cd129fa8e29da43c46e9615ed5e847222aad8ed4f33678d8a4ced513",
   "csp": {
     "present": true,
     "directives": {
